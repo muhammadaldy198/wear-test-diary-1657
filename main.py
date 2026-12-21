@@ -8,6 +8,8 @@ this stages only, no submit before final evidence.
 
 import os
 
+# Separate-turn revision: hour receipts replace QC-card class
+# that ranked 4089; diary must match twice.
 RECIPE = (
     "Wear-Test Diary: Midnight Coffee Vanilla, one small spray bottle from a 100g whole-gram batch.\n"
     "BASE: vanilla absolute 5g, coffee absolute 2g, patchouli oil 1g, cedarwood oil 1g. HEART: jasmine absolute 3g, orange blossom absolute 3g. TOP: pear fragrance oil 2g, pink pepper oil 1g.\n"
